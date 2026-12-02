@@ -1,0 +1,13 @@
+{
+	"nodes":[
+		{"id":"aa4547f2d24651d6","type":"text","text":"## **08:15** - Summative test\n## **08:40** - Explain the Chapter 2 test on 16 December \n## **08:45** - Discuss Alice in Wonderland","x":-324,"y":-163,"width":649,"height":215,"color":"4"},
+		{"id":"87aeb6f7cd498550","type":"text","text":"# **Today's Class: Summative Test**","x":-301,"y":-264,"width":602,"height":68,"color":"2"},
+		{"id":"e8e2f1141c55f7d8","type":"text","text":"# **Homework / Test Preparation**\n## **Chapter 2 Test: Wednesday, 16 December**\n\n### Use the study guide and practice questions to prepare.","x":-324,"y":91,"width":650,"height":182,"color":"1"},
+		{"id":"b6f092ce4d238a71","type":"text","text":"# **Cambridge Challenge: Next Class**\n\n### If you score **more than 80%** on today’s summative test, you may choose to take a C2 VWO6/ Cambridge test next class.\n\n### Taking the C2 test is optional.","x":1082,"y":-139,"width":650,"height":230,"color":"3"},
+		{"id":"b6b9bfcbcbb0769f","type":"text","text":"# **Summative Test**\n\n### Open your laptop and open Kwizl.\n### Make the Summative chapter 2 test in *silence* you have until **08:40** \n\n","x":386,"y":-139,"width":650,"height":230,"color":"3"}
+	],
+	"edges":[
+		{"id":"9606b2ddd1338ecd","fromNode":"aa4547f2d24651d6","fromSide":"right","toNode":"b6b9bfcbcbb0769f","toSide":"left"},
+		{"id":"7a89333915309393","fromNode":"b6b9bfcbcbb0769f","fromSide":"right","toNode":"b6f092ce4d238a71","toSide":"left"}
+	]
+}
