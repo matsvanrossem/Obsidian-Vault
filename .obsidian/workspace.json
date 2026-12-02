@@ -11,17 +11,14 @@
             "id": "6928f0d86651677a",
             "type": "leaf",
             "state": {
-              "type": "canvas",
+              "type": "markdown",
               "state": {
-                "file": "Lessen/VWO 2/Lesplannen/Week 48/27 November.canvas",
-                "viewState": {
-                  "x": 1337.9896373056997,
-                  "y": 172.47150259067365,
-                  "zoom": -0.6554704761755052
-                }
+                "file": "Documenten/Bijlages/Chapter 2 Study Guide.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-layout-dashboard",
-              "title": "27 November"
+              "icon": "lucide-file",
+              "title": "Chapter 2 Study Guide"
             }
           }
         ]
@@ -262,33 +259,36 @@
       "print:Print note": false
     }
   },
-  "active": "6928f0d86651677a",
+  "active": "2c02cc20cbb5c898",
   "lastOpenFiles": [
+    "Lessen/HAVO 3/Lesplannen/Week 46/12 November.canvas",
+    "Lessen/HAVO 3/Lesplannen/Week 49/Week_49_Lesson_2_3HAVO_I_Grammar_6.md",
+    "Lessen/HAVO 3/Lesplannen/Week 49/Week_49_Lesson_1_3HAVO_H_Speaking_Stone_4.md",
+    "Lessen/HAVO 3/Lesplannen/Week 48/Week_48_Lesson_2_3HAVO_Countries_and_Cultures.md",
+    "Lessen/HAVO 3/Lesplannen/Week 48/Week_48_Lesson_1_3HAVO_Listening_Review_and_Catch_Up.md",
+    "Lessen/HAVO 3/Lesplannen/Week 47/Week_47_Lesson_2_3HAVO_G_Reading.md",
+    "Lessen/HAVO 3/Lesplannen/Week 47/Week_47_Lesson_1_3HAVO_F_Listening.md",
+    "Lessen/HAVO 3/Lesplannen/Week 48/25 November.canvas",
+    "Lessen/HAVO 3/Lesplannen/Week 48/26 November.canvas",
+    "Lessen/HAVO 3/Lesplannen/Week 48/Plattegrond t201.canvas",
+    "Lessen/HAVO 3/Lesplannen/Week 47/18 Nov 2026.canvas",
+    "Lessen/HAVO 3/Lesplannen/Week 47/19 november 2026.canvas",
+    "Lessen/VWO 2/Lesplannen/Week 48/26 November.canvas",
+    "Lessen/VWO 2/Lesplannen/Week 48/25 November.canvas",
+    "Lessen/VWO 2/Lesplannen/Week 48/27 November.canvas",
+    "Documenten/Planners/Health_Weekly_Lesson_Planner_2VWO.md",
     "Lessen/VWO 2/Lesplannen/Week 48/Alice in Wonderland Lesson Series/Lessonplan 2.md",
     "Lessen/VWO 2/Lesplannen/Week 48/Alice in Wonderland Lesson Series/Student Reader and Workbook 2.md",
-    "Lessen/VWO 2/Lesplannen/Week 48/26 November.canvas",
     "file:C:/Users/Matsv/Downloads/Student Reader and Workbook 2.pdf",
     "file:C:/Users/Matsv/Downloads/Lessonplan 2.pdf",
-    "Lessen/VWO 2/Lesplannen/Week 48/25 November.canvas",
     "Lessen/VWO 2/Lesplannen/Week 48/Alice in Wonderland Lesson Series/Student Reader and Workbook 1.md",
     "Lessen/VWO 2/Lesplannen/Week 48/Alice in Wonderland Lesson Series/Lesson 3.md",
     "file:C:/Users/Matsv/Downloads/Lesson 2 - Advice from a Caterpillar - Revised.pdf",
     "Lessen/VWO 2/Lesplannen/Week 40/Lesplan 2 VWO ; Reading and TestPlanner.md",
     "Lessen/VWO 2/Lesplannen/Week 48/Alice in Wonderland Lesson Series/Lesson 2.md",
-    "Documenten/Planners/Health_Weekly_Lesson_Planner_2VWO.md",
     "Lessen/VWO 2/Lesplannen/Week 48/Alice in Wonderland Lesson Series/Student Reader and Workbook 2.docx",
-    "Lessen/VWO 2/Lesplannen/Week 48/27 November.canvas",
     "Lessen/VWO 2/Lesplannen/Week 48/Alice in Wonderland Lesson Series/Student_Reader_and_Workbook_Original_Text.md",
     "Lessen/VWO 2/Lesplannen/Week 48/Alice in Wonderland Lesson Series/Lesson 1.md",
-    "Lessen/HAVO 3/Lesplannen/Week 47/18 Nov 2026.canvas",
-    "Lessen/HAVO 3/Lesplannen/Week 48/Week_48_Lesson_1_3HAVO_Listening_Review_and_Catch_Up.md",
-    "Lessen/HAVO 3/Lesplannen/Week 48/Plattegrond t201.canvas",
-    "Lessen/HAVO 3/Lesplannen/Week 48/Week_48_Lesson_2_3HAVO_Countries_and_Cultures.md",
-    "Lessen/HAVO 3/Lesplannen/Week 47/Week_47_Lesson_2_3HAVO_G_Reading.md",
-    "Lessen/HAVO 3/Lesplannen/Week 47/Week_47_Lesson_1_3HAVO_F_Listening.md",
-    "Lessen/HAVO 3/Lesplannen/Week 48/25 November.canvas",
-    "Lessen/HAVO 3/Lesplannen/Week 48/26 November.canvas",
-    "Lessen/HAVO 3/Lesplannen/Week 47/19 november 2026.canvas",
     "Lessen/VWO 2/Lesplannen/Week 48/Alice in Wonderland Lesson Series/~WRL0001.tmp",
     "Lessen/VWO 2/Lesplannen/Week 48/Alice in Wonderland Lesson Series/~WRD0000.tmp",
     "Lessen/VWO 2/Lesplannen/Week 48/Alice in Wonderland Lesson Series/Student Reader and Workbook 1.docx",
@@ -308,8 +308,6 @@
     "Untitled-1795426573818.webp",
     "kerndoelen-1795431799589.webp",
     "Documenten/Bijlages/kerndoelen.md",
-    "Documenten/Bijlages/Alles wat nog komen gaat.md",
-    "Documenten/Bijlages/Alles wat je wilt bewaren.md",
     "Documenten/Bijlages/2 Oct 2026-1790882224469.webp",
     "Documenten/Bijlages/2 Oct 2026-1790882227649.webp",
     "18 November-1794993721347.webp",
