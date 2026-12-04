@@ -20,8 +20,21 @@
               "icon": "lucide-file",
               "title": "Reflection on Lesson Observation"
             }
+          },
+          {
+            "id": "6c9655a91d3f46b3",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "file:E:/Hobby/DND/Player files/Starfinder/Characters/Waylan Crate starfinder 2e.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "Waylan Crate starfinder 2e"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -259,7 +272,7 @@
       "print:Print note": false
     }
   },
-  "active": "6928f0d86651677a",
+  "active": "6c9655a91d3f46b3",
   "lastOpenFiles": [
     "Schoolopdrachten/Deadlines and exercises/Pip1/Documenten/Persoonlijk Ontwikkeling Plan.md",
     "Lessen/VWO 2/Lesplannen/Week 48/Alice in Wonderland Lesson Series/Teacher Answer Key and Rubric.md",
