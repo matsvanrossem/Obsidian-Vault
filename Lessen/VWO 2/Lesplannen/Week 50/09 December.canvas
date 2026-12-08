@@ -1,0 +1,10 @@
+{
+	"nodes":[
+		{"id":"9b3b2df82da54e12","type":"text","text":"# **Today's Class**","x":-301,"y":-264,"width":602,"height":68,"color":"2"},
+		{"id":"60804d2e7b5f4cc5","type":"text","text":"## **10:50** - VIL Questionnaire\n## **11:15** - Reading\n## **11:35** - VWO 6 Test Results","x":-324,"y":-163,"width":649,"height":156,"color":"4"},
+		{"id":"dbb75f881aa549a3","type":"text","text":"## **VIL Questionnaire**\n\n- Open the PDF with your name in Google Classroom.\n- Log in at [VIL](https://vil.fss.uu.nl/vragenlijst) with your own student code.\n- Answer honestly and independently.\n- Submit your questionnaire. Do not use or share anyone else's code.\n- When you are done with the questionnaire pleas start with reading in your book.  ","x":440,"y":-264,"width":590,"height":272,"color":"5"},
+		{"id":"e65d1dc3751846aa","type":"text","text":"## **Reading**\n\n- Read quietly and independently.\n- Stay focused on your reading.","x":440,"y":48,"width":590,"height":145,"color":"4"},
+		{"id":"dac7c12ecc5a413d","type":"text","text":"## **VWO 6 Test Results**\n\n- Review the test results.\n- Was this a challenge or an impossible task?","x":440,"y":233,"width":590,"height":180,"color":"1"}
+	],
+	"edges":[]
+}
