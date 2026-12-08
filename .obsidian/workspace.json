@@ -128,7 +128,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 389.20001220703125
+    "width": 389.20001220703125,
+    "collapsed": true
   },
   "right": {
     "id": "e2b37f469a836683",
@@ -274,6 +275,43 @@
       "obsidian-excalidraw-plugin:New drawing": false,
       "print:Print note": false
     }
+  },
+  "floating": {
+    "id": "44c643103833449c",
+    "type": "floating",
+    "children": [
+      {
+        "id": "ee876055e256c181",
+        "type": "window",
+        "children": [
+          {
+            "id": "bb26814caeb31383",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "07e287e13922ae50",
+                "type": "leaf",
+                "state": {
+                  "type": "pdf",
+                  "state": {
+                    "file": "file:C:/Users/Matsv/Downloads/English_VWO_Marking_Guide.pdf"
+                  },
+                  "icon": "lucide-file-text",
+                  "title": "English_VWO_Marking_Guide"
+                }
+              }
+            ]
+          }
+        ],
+        "direction": "vertical",
+        "x": 1,
+        "y": 0,
+        "width": 1278,
+        "height": 1391,
+        "maximize": false,
+        "zoom": 0
+      }
+    ]
   },
   "active": "401ca2b93e674c63",
   "lastOpenFiles": [
