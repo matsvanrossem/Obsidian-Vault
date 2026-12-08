@@ -11,15 +11,33 @@
             "id": "2840b044eae4238e",
             "type": "leaf",
             "state": {
+              "type": "canvas",
+              "state": {
+                "file": "Lessen/VWO 2/Lesplannen/Week 49/03 December.canvas",
+                "viewState": {
+                  "x": 704,
+                  "y": 4.5,
+                  "zoom": -0.09123941703843552
+                }
+              },
+              "icon": "lucide-layout-dashboard",
+              "title": "03 December"
+            }
+          },
+          {
+            "id": "401ca2b93e674c63",
+            "type": "leaf",
+            "state": {
               "type": "pdf",
               "state": {
-                "file": "Schoolopdrachten/Cursushandleidingen/Cursushandleiding VAKD1 (2026-2027) 07072026_sem 1 2026.pdf"
+                "file": "file:C:/Users/Matsv/Downloads/English_VWO_Marking_Guide.pdf"
               },
               "icon": "lucide-file-text",
-              "title": "Cursushandleiding VAKD1 (2026-2027) 07072026_sem 1 2026"
+              "title": "English_VWO_Marking_Guide"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -257,8 +275,13 @@
       "print:Print note": false
     }
   },
-  "active": "2840b044eae4238e",
+  "active": "401ca2b93e674c63",
   "lastOpenFiles": [
+    "Lessen/VWO 2/Lesplannen/Week 49/03 December.canvas",
+    "Lessen/VWO 2/Lesplannen/Week 49/VWO6 and Cambridge English/Part-1-Multiple-Choice-Cloze-Test-5-CPE.pdf",
+    "Lessen/VWO 2/Lesplannen/Week 49/VWO6 and Cambridge English/vw-1002-a-23-2-o.pdf",
+    "Lessen/VWO 2/Lesplannen/Week 49/VWO6 and Cambridge English/Part-4-Key-Word-Transformation-Test-5-CPE.pdf",
+    "Schoolopdrachten/Cursushandleidingen/Cursushandleiding VAKD1 (2026-2027) 07072026_sem 1 2026.pdf",
     "file:E:/Hobby/DND/Player files/Starfinder/Characters/Waylan Crate starfinder 2e.pdf",
     "Untitled-1795426573818.webp",
     "Schoolopdrachten/Deadlines and exercises/Pip1/Documenten/Reflection on Lesson Observation.md",
@@ -268,15 +291,11 @@
     "Lessen/VWO 2/Lesplannen/Week 48/26 November.canvas",
     "Lessen/VWO 2/Lesplannen/Week 48/Alice in Wonderland Lesson Series/Lessonplan 2.md",
     "Lessen/VWO 2/Lesplannen/Week 48/Alice in Wonderland Lesson Series/Lesson 3.md",
-    "Lessen/VWO 2/Lesplannen/Week 49/03 December.canvas",
     "Lessen/VWO 2/Lesplannen/Week 49/VWO6 and Cambridge English/Part-3-Word-Formation-Test-5-CPE.pdf",
     "Lessen/VWO 2/Lesplannen/Week 49/VWO6 and Cambridge English/VW-1002-a-23-1-c.pdf",
-    "Lessen/VWO 2/Lesplannen/Week 49/VWO6 and Cambridge English/vw-1002-a-23-2-o.pdf",
     "Lessen/VWO 2/Lesplannen/Week 49/VWO6 and Cambridge English",
     "Lessen/VWO 2/Lesplannen/Week 49/VWO6 and Cambridge English/vw-1002-a-23-1-b.pdf",
     "Lessen/VWO 2/Lesplannen/Week 49/VWO6 and Cambridge English/Part-2-Open-Cloze-Test-5-CPE.pdf",
-    "Lessen/VWO 2/Lesplannen/Week 49/VWO6 and Cambridge English/Part-1-Multiple-Choice-Cloze-Test-5-CPE.pdf",
-    "Lessen/VWO 2/Lesplannen/Week 49/VWO6 and Cambridge English/Part-4-Key-Word-Transformation-Test-5-CPE.pdf",
     "Lessen/VWO 2/Lesplannen/week 47/19 November.canvas",
     "Lessen/VWO 2/Lesplannen/week 47/20 November.canvas",
     "Lessen/VWO 2/Lesplannen/Week 48/27 November.canvas",
@@ -293,7 +312,6 @@
     "Lessen/HAVO 3/Lesplannen/Week 48/Plattegrond t201.canvas",
     "Documenten/Planners/Health_Weekly_Lesson_Planner_2VWO.md",
     "Lessen/VWO 2/Lesplannen/Week 48/Alice in Wonderland Lesson Series/Student Reader and Workbook 2.md",
-    "file:C:/Users/Matsv/Downloads/Student Reader and Workbook 2.pdf",
     "Lessen/VWO 2/Lesplannen/Week 48/Alice in Wonderland Lesson Series/Student Reader and Workbook 1.md",
     "Lessen/VWO 2/Lesplannen/Week 40/Lesplan 2 VWO ; Reading and TestPlanner.md",
     "Lessen/VWO 2/Lesplannen/Week 48/Alice in Wonderland Lesson Series/Lesson 2.md",
