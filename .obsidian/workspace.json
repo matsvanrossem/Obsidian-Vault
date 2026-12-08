@@ -4,19 +4,19 @@
     "type": "split",
     "children": [
       {
-        "id": "8078eb4102fbbfc9",
+        "id": "ec266ecc6c574b2f",
         "type": "tabs",
         "children": [
           {
-            "id": "925128ca96e9a94c",
+            "id": "2840b044eae4238e",
             "type": "leaf",
             "state": {
               "type": "pdf",
               "state": {
-                "file": "file:E:/Hobby/DND/Player files/Starfinder/Characters/Waylan Crate starfinder 2e.pdf"
+                "file": "Schoolopdrachten/Cursushandleidingen/Cursushandleiding VAKD1 (2026-2027) 07072026_sem 1 2026.pdf"
               },
               "icon": "lucide-file-text",
-              "title": "Waylan Crate starfinder 2e"
+              "title": "Cursushandleiding VAKD1 (2026-2027) 07072026_sem 1 2026"
             }
           }
         ]
@@ -257,11 +257,11 @@
       "print:Print note": false
     }
   },
-  "active": "925128ca96e9a94c",
+  "active": "2840b044eae4238e",
   "lastOpenFiles": [
+    "file:E:/Hobby/DND/Player files/Starfinder/Characters/Waylan Crate starfinder 2e.pdf",
     "Untitled-1795426573818.webp",
     "Schoolopdrachten/Deadlines and exercises/Pip1/Documenten/Reflection on Lesson Observation.md",
-    "file:E:/Hobby/DND/Player files/Starfinder/Characters/Waylan Crate starfinder 2e.pdf",
     "Schoolopdrachten/Deadlines and exercises/Pip1/Documenten/Persoonlijk Ontwikkeling Plan.md",
     "Lessen/VWO 2/Lesplannen/Week 48/Alice in Wonderland Lesson Series/Teacher Answer Key and Rubric.md",
     "Lessen/VWO 2/Lesplannen/Week 48/25 November.canvas",
