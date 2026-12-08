@@ -6,5 +6,9 @@
 		{"id":"e65d1dc3751846aa","type":"text","text":"## **Reading**\n\n- Read quietly and independently.\n- Stay focused on your reading.","x":440,"y":48,"width":590,"height":145,"color":"4"},
 		{"id":"dac7c12ecc5a413d","type":"text","text":"## **VWO 6 Test Results**\n\n- Review the test results.\n- Was this a challenge or an impossible task?","x":440,"y":233,"width":590,"height":180,"color":"1"}
 	],
-	"edges":[]
+	"edges":[
+		{"id":"78d52d3027619612","fromNode":"60804d2e7b5f4cc5","fromSide":"right","toNode":"dbb75f881aa549a3","toSide":"left"},
+		{"id":"da8e48bbc541669b","fromNode":"dbb75f881aa549a3","fromSide":"bottom","toNode":"e65d1dc3751846aa","toSide":"top"},
+		{"id":"581199314a41d1f1","fromNode":"e65d1dc3751846aa","fromSide":"bottom","toNode":"dac7c12ecc5a413d","toSide":"top"}
+	]
 }
