@@ -40,10 +40,3 @@ Spend the final 8 minutes exploring the completed class story. Which choice did 
 
 [[01 - The City After Dark|Play the class adventure]]
 
-## Teacher setup
-- Copy this entire folder into your Obsidian vault. Open this note first. Replace the previous adventure folder rather than keeping duplicate notes.
-- Assign groups A–F four students each and G–H three students each. Use the seating plan in the lesson Canvas. Each student writes exactly one passage. Groups A–F have an extra ending (Passage 4).
-- If students use Google Docs, paste their final texts into the matching notes in your vault. If they edit Obsidian files directly, collect the three or four edited notes per group and replace the corresponding originals. Do not rename files.
-- Remove each writing-brief callout once the group has finished. Keep the story choices and restart links. If students change a choice, update its display text after the vertical bar, leaving the target filename intact.
-- Start the finished adventure in Reading view from the opening note. Click a choice to follow it. No plugins are needed.
-- The 8-minute exploration assumes the final passages have been collected and pasted or merged by then. If collection takes longer, share sample routes and explore the full story next lesson.
