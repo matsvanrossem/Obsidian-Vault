@@ -31,3 +31,9 @@ Use it for experiences or situations that started in the past and continue now.
 - [ ] We have included the group letter and everyone's name in our submission.
 
 [[00 - Lesson Guide|Back to the lesson guide]]
+
+---
+
+## Feedback
+
+The grammar explanations and example sentences are clear and accurate for this assignment. No significant spelling or grammar errors were found. The checklist is useful for checking the required verb forms and story structure.

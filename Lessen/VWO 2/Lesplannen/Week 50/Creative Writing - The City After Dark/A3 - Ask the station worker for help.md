@@ -1,15 +1,5 @@
 # Ask the station worker for help
 
-> [!note] Group A | Passage 3: Ending B
-> **Your reader chose:** Ask the station worker for help.
->
-> Write 40–60 words. Continue from the second choice. Make this ending different from the first ending.
->
-> Use **have to / has to** for obligation and **could / couldn’t** for past ability or permission. Put the required grammar in bold.
->
-> Example: You have to leave now. As a child, you could climb any tree.
->
-> Replace the placeholder below with your passage. Remove this writing brief when your story is finished. [[02 - Grammar and Checklist|Grammar help]]
 
 [Write your passage here.]
 
@@ -17,3 +7,9 @@
 
 [[A1 - The Underground Tunnel|Try another choice]]  
 [[01 - The City After Dark|Restart the adventure]]
+
+---
+
+## Feedback
+
+No student-written passage is present. Write a 40–60-word ending about asking the station worker for help. Include and bold 'have to' or 'has to' for obligation and 'could' or 'couldn’t' for past ability or permission.

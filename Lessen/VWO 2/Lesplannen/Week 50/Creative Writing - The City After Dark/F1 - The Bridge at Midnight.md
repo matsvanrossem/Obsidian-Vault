@@ -1,20 +1,17 @@
 # The Bridge at Midnight
 
-> [!note] Group F | Passage 1: The decision
-> **Prompt:** Streetlights flash in a strange pattern. A boat waits below the bridge, and a cyclist offers to take you to a tower. Time is running out.
->
-> Write 40–60 words. Introduce the location, reveal a clue or problem, and lead naturally into the three choices below.
->
-> Include **two present perfect sentences** (one experience and one ongoing situation with *for* or *since*) and **can** for ability or permission. Put the required grammar in bold.
->
-> Example: You have seen this symbol before. The door has been locked for years. You can use the key.
->
-> Replace the placeholder below with your passage. Remove this writing brief when your story is finished. [[02 - Grammar and Checklist|Grammar help]]
+It’s raining and the key in your hand is cold.  The wood of the bridge is soaking wet. Far away you can see flashing streetlights, a cyclist passes by looks at you and the key. He nods, but says nothing. When you wanna make a move a mysterious boatsails under the bridge. Who are you going with?
 
-[Write your passage here.]
+The flashing streetlight, the cyclist or the boat?
 
 ## What do you do?
 
-- [[F2 - Take the boat|Take the boat.]]
-- [[F3 - Follow the cyclist|Follow the cyclist.]]
+- [[F2 - Take the boat|Take the boat.]]  
+- [[F3 - Follow the cyclist|Follow the cyclist.]]  
 - [[F4 - Investigate the flashing streetlights|Investigate the flashing streetlights.]]
+
+---
+
+## Feedback
+
+The rain and three mysterious options create a strong atmosphere. Correct 'boatsails' to 'boat sails', and add punctuation between 'a cyclist passes by' and 'looks at you', or join them with 'and'. 'Wanna' is informal; use 'want to' in standard written English. Add the two required present perfect examples and bold them and 'can'.

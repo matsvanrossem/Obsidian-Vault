@@ -1,19 +1,14 @@
 # The Empty Theatre
 
-> [!note] Group H | Passage 1: The decision
-> **Prompt:** You enter a theatre where the stage lights are still on, but the audience has disappeared. A recorded voice calls your name. A silver lock on a box sits beside the stage curtain.
->
-> Write 40–60 words. Introduce the location, reveal a clue or problem, and lead naturally into the two choices below.
->
-> Include **two present perfect sentences** (one experience and one ongoing situation with *for* or *since*) and **can** for ability or permission. Put the required grammar in bold.
->
-> Example: You have seen this symbol before. The door has been locked for years. You can use the key.
->
-> Replace the placeholder below with your passage. Remove this writing brief when your story is finished. [[02 - Grammar and Checklist|Grammar help]]
-
-[Write your passage here.]
+You walk through doors and look around you. You see a theater with the lights on, bright and white. But the strange thing is, you **can’t** see the audience. It’s not just an empty space, **you aren’t able to see** it. You think it’s strange, but you let it go. **You are looking for** anything that can explain this, so you walk around. You look around, but you suddenly hear an alarm and see a box in a corner of the stage. The alarm sounds strangely like a voice…
 
 ## What do you do?
 
-- [[H2 - Open the box on stage|Open the box on stage.]]
+- [[H2 - Open the box on stage|Open the box on stage.]]  
 - [[H3 - Investigate the voice backstage|Investigate the voice backstage.]]
+
+---
+
+## Feedback
+
+The mysterious voice and empty theatre create effective suspense. Most sentences are grammatically accurate, but 'You walk through doors' could be 'You walk through the doors' and 'You look around' is repeated. 'Theater' is valid American spelling; use 'theatre' consistently if following British English. Add the two required present perfect sentences and bold them; 'can’t' is already correctly used.

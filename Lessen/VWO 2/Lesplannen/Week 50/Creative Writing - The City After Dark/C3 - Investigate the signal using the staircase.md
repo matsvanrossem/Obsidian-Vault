@@ -1,19 +1,15 @@
 # Investigate the signal using the staircase
 
-> [!note] Group C | Passage 3: Ending B
-> **Your reader chose:** Investigate the signal using the staircase.
->
-> Write 40–60 words. Continue from the second choice. Make this ending different from the first ending.
->
-> Use **have to / has to** for obligation and **could / couldn’t** for past ability or permission. Put the required grammar in bold.
->
-> Example: You have to leave now. As a child, you could climb any tree.
->
-> Replace the placeholder below with your passage. Remove this writing brief when your story is finished. [[02 - Grammar and Checklist|Grammar help]]
 
-[Write your passage here.]
+You walk down the stairs, the signal gets stronger. The signal is right under you, you grab a crowbar and you smash the stairs. You find a weird machine under the stairs, you jump down but you have to make yourself very small to fit in the space. When you’re at the machine you start to inspect it. at the side of the machine there is a timer, every second it goes down. At the back if
 
 **THE END**
 
 [[C1 - The Rooftop Message|Try another choice]]  
 [[01 - The City After Dark|Restart the adventure]]
+
+---
+
+## Feedback
+
+The stronger signal and countdown are effective suspenseful details. Several sentences join complete clauses with commas; split them or use conjunctions, and capitalise 'at' after the full stop. 'At the back if' is incomplete, so finish the ending rather than guessing what happens next. 'Have to' is present; add 'could/couldn’t' for past ability or permission and bold both required forms.

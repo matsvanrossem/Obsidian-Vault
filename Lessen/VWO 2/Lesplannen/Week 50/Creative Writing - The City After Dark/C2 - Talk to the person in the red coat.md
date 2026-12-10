@@ -1,19 +1,17 @@
-# Talk to the person in the red coat
+# Talk to the person in the red coat&nbsp;
 
-> [!note] Group C | Passage 2: Ending A
-> **Your reader chose:** Talk to the person in the red coat.
->
-> Write 40–60 words. Continue from the first choice. Show what happens and finish the story.
->
-> Use **should / shouldn’t** for advice and **could** for a future possibility. Put the required grammar in bold.
->
-> Example: You should check the key first. The alarm could go off.
->
-> Replace the placeholder below with your passage. Remove this writing brief when your story is finished. [[02 - Grammar and Checklist|Grammar help]]
 
-[Write your passage here.]
+You decided to speak to the man in the red coat, he says:”Wrong choice”. You get into a fight with the man, he is way stronger than you but you keep fighting. Your foot slips while dodging one of his punches. You fall face first on the ground and the man starts laughing. Then he picks you up and drags you to the edge of the rooftop, he spits on your face out of disrespect. He grunts while lifting you up and throws you off the building, while you're falling you hear a very faint laugh. You Die.
+
 
 **THE END**
 
+
 [[C1 - The Rooftop Message|Try another choice]]  
 [[01 - The City After Dark|Restart the adventure]]
+
+---
+
+## Feedback
+
+The confrontation builds tension and has a definite ending. Keep the tense consistent ('You decided' changes to present tense), add spaces and correct punctuation around 'he says:”Wrong choice”', and split the comma splices into sentences. 'Face-first' and 'spits in your face' are more natural, and 'Die' should be lowercase. Include and bold 'should/shouldn’t' and 'could' for future possibility.

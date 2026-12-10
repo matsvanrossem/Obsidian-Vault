@@ -1,19 +1,15 @@
 # Investigate the voice backstage
 
-> [!note] Group H | Passage 3: Ending B
-> **Your reader chose:** Investigate the voice backstage.
->
-> Write 40–60 words. Continue from the second choice. Make this ending different from the first ending.
->
-> Use **have to / has to** for obligation and **could / couldn’t** for past ability or permission. Put the required grammar in bold.
->
-> Example: You have to leave now. As a child, you could climb any tree.
->
-> Replace the placeholder below with your passage. Remove this writing brief when your story is finished. [[02 - Grammar and Checklist|Grammar help]]
 
-[Write your passage here.]
+Finally the alarm stops. I heard the voice saying: come here, come here. it kept getting louder. **I couldn't** stop my feets they walked to the stage. I wanted to turn around and run but I couldn't. I pushed the canvas aside and saw…. noting. and the voice was gone. I must have imagined it. **I have** to go now because I am coming late for school. I turned around but then i heart a noise en looked up and wath i saw was the lasting i ever saw.
 
 **THE END**
 
 [[H1 - The Empty Theatre|Try the other choice]]  
 [[01 - The City After Dark|Restart the adventure]]
+
+---
+
+## Feedback
+
+The mysterious voice creates suspense, and 'couldn’t' and 'have to' are appropriate choices. Correct 'feets' to 'feet', 'noting' to 'nothing', 'i' to 'I', 'heart' to 'heard', 'en' to 'and', 'wath' to 'what' and 'lasting' to 'last thing'. Use 'I am late for school' or 'I am going to be late for school', punctuate the dialogue and split run-on sentences. Keep the tense and second-person perspective consistent, and bold the complete phrase 'have to'.
