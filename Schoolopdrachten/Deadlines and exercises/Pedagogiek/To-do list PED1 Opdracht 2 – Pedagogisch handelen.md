@@ -6,13 +6,13 @@ _Richtlijn: 300 woorden_
 
 - [x] Kies één van de drie thema's:
     - Leefwereld en culturele diversiteit
-- [ ] Formuleer een relevante praktijkvraag.
+- [x] Formuleer een relevante praktijkvraag.
 	      **Hoe kan ik in mijn pedagogisch handelen omgaan met mogelijke discrepanties tussen de leefwereld van leerlingen en de normen en verwachtingen binnen de school?**
 - [ ] Beschrijf de context van je praktijkvraag.
-- [ ] Leg uit waarom je deze praktijkvraag hebt gekozen.
+- [x] Leg uit waarom je deze praktijkvraag hebt gekozen.
 		Mijn keuze voor deze praktijkvraag komt voort uit mijn ambitie om mij in de toekomst te specialiseren in de begeleiding van leerlingen met uiteenlopende onderwijs- en ondersteuningsbehoeften, waaronder leerlingen met ADHD, dyslexie en autisme. Ik ben geïnteresseerd in de wijze waarop de individuele leefwereld van leerlingen hun ontwikkeling, gedrag en schoolervaringen beïnvloedt. Daarbij wil ik verder kijken dan eventuele diagnoses of leerproblemen en juist aandacht besteden aan de bredere sociale, persoonlijke en culturele context waarin leerlingen opgroeien.
 			Ik wil onderzoeken in hoeverre de normen, verwachtingen en structuren binnen het onderwijs aansluiten bij de uiteenlopende leefwerelden van leerlingen en welke pedagogische dilemma's kunnen ontstaan wanneer deze onvoldoende op elkaar aansluiten.
-- [ ] Leg uit waarom deze vraag relevant is voor jouw pedagogisch handelen.
+- [x] Leg uit waarom deze vraag relevant is voor jouw pedagogisch handelen.
 		Deze praktijkvraag is relevant voor mijn pedagogisch handelen omdat ik als docent niet uitsluitend verantwoordelijk ben voor de kennisontwikkeling van leerlingen, maar ook een bijdrage lever aan hun persoonlijke en sociaal-emotionele ontwikkeling. Inzicht in de leefwereld van leerlingen kan mij helpen om hun gedrag, behoeften en ervaringen beter te begrijpen en mijn pedagogische keuzes hier bewust op af te stemmen.
 			Daarnaast biedt deze praktijkvraag mij de mogelijkheid om kritisch te reflecteren op mijn eigen referentiekader, aannames en verwachtingen ten aanzien van leerlingen. Ik wil onderzoeken hoe ik recht kan doen aan individuele verschillen, zonder leerlingen te stigmatiseren of mijn verwachtingen van hen bij voorbaat te verlagen. Hiermee wil ik bijdragen aan een inclusief pedagogisch klimaat waarin leerlingen zich erkend voelen en de ruimte krijgen om zich naar hun mogelijkheden te ontwikkelen.
 
