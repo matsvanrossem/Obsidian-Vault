@@ -11,14 +11,12 @@
             "id": "c922682f5fecb82f",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "pdf",
               "state": {
-                "file": "Schoolopdrachten/Deadlines and exercises/Pedagogiek/Pedagogisch handelen.md",
-                "mode": "source",
-                "source": false
+                "file": "Schoolopdrachten/Cursushandleidingen/26sep Cursushandleiding Pedagogiek 1.pdf"
               },
-              "icon": "lucide-file",
-              "title": "Pedagogisch handelen"
+              "icon": "lucide-file-text",
+              "title": "26sep Cursushandleiding Pedagogiek 1"
             }
           },
           {
@@ -140,7 +138,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Schoolopdrachten/Deadlines and exercises/Pedagogiek/Pedagogisch handelen.md",
+                "file": "Schoolopdrachten/Cursushandleidingen/26sep Cursushandleiding Pedagogiek 1.pdf",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -254,6 +252,7 @@
   "active": "c922682f5fecb82f",
   "lastOpenFiles": [
     "Schoolopdrachten/Deadlines and exercises/Pedagogiek/To-do list PED1 Opdracht 2 – Pedagogisch handelen.md",
+    "Schoolopdrachten/Deadlines and exercises/Pedagogiek/Pedagogiek 1; Complete To-Do List.md",
     "Schoolopdrachten/Deadlines and exercises/Pedagogiek/Pedagogisch handelen.md",
     "Schoolopdrachten/Cursushandleidingen/26sep Cursushandleiding Pedagogiek 1.pdf",
     "Schoolopdrachten/Deadlines and exercises/Pedagogiek/Untitled Diagram.svg",
