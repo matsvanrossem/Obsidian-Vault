@@ -20,17 +20,17 @@ _Richtlijn: 300 woorden_
 
 _Richtlijn: 600 woorden_
 
-- [ ] Kies twee personen om te interviewen (leerlingen en/of collega's).
-- [ ] Bedenk relevante interviewvragen.
-- [ ] Plan beide interviews in.
-- [ ] Neem interview 1 af.
-- [ ] Neem interview 2 af.
-- [ ] Werk beide interviews uit.
-- [ ] Beschrijf waarom je deze personen hebt gekozen.
-- [ ] Beschrijf hoe je de interviews hebt aangepakt.
-- [ ] Beschrijf hoe de interviews zijn verlopen.
-- [ ] Vat de belangrijkste resultaten samen.
-- [ ] Leg het verband tussen de resultaten en je praktijkvraag.
+- [x] Kies twee personen om te interviewen (leerlingen en/of collega's).
+- [x] Bedenk relevante interviewvragen.
+- [x] Plan beide interviews in.
+- [x] Neem interview 1 af.
+- [x] Neem interview 2 af.
+- [x] Werk beide interviews uit.
+- [x] Beschrijf waarom je deze personen hebt gekozen.
+- [x] Beschrijf hoe je de interviews hebt aangepakt.
+- [x] Beschrijf hoe de interviews zijn verlopen.
+- [x] Vat de belangrijkste resultaten samen.
+## Leg het verband tussen de resultaten en je praktijkvraag.
 
 ## 3. Literatuuronderzoek
 

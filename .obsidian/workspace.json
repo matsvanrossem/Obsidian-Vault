@@ -40,8 +40,21 @@
               "icon": "lucide-file",
               "title": "Pedagogisch handelen"
             }
+          },
+          {
+            "id": "5b800d84be0603ed",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "Schoolopdrachten/Cursushandleidingen/26sep Cursushandleiding Pedagogiek 1.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "26sep Cursushandleiding Pedagogiek 1"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -279,10 +292,11 @@
       "print:Print note": false
     }
   },
-  "active": "c922682f5fecb82f",
+  "active": "2840b044eae4238e",
   "lastOpenFiles": [
-    "Schoolopdrachten/Deadlines and exercises/Pedagogiek/To-do list PED1 Opdracht 2 – Pedagogisch handelen.md",
+    "Schoolopdrachten/Cursushandleidingen/26sep Cursushandleiding Pedagogiek 1.pdf",
     "Schoolopdrachten/Deadlines and exercises/Pedagogiek/Pedagogisch handelen.md",
+    "Schoolopdrachten/Deadlines and exercises/Pedagogiek/To-do list PED1 Opdracht 2 – Pedagogisch handelen.md",
     "Lessen/VWO 2/Lesplannen/Week 50/Creative Writing - The City After Dark/G1 - The Clockmaker_s Workshop.md",
     "Lessen/VWO 2/Lesplannen/Week 50/Creative Writing - The City After Dark.zip",
     "Lessen/VWO 2/Lesplannen/Week 50/Creative Writing - The City After Dark/G3 - Read the clockmaker_s notebook.md",
@@ -307,7 +321,6 @@
     "Lessen/VWO 2/Lesplannen/Week 50/Creative Writing - The City After Dark/C3 - Investigate the signal using the staircase.md",
     "Lessen/VWO 2/Lesplannen/Week 50/Creative Writing - The City After Dark/C2 - Talk to the person in the red coat.md",
     "Lessen/VWO 2/Lesplannen/Week 50/Creative Writing - The City After Dark/B1 - The Locked Museum.md",
-    "Lessen/VWO 2/Lesplannen/Week 50/Creative Writing - The City After Dark/B3 - Stay with the security guard.md",
     "Lessen/VWO 2/Lesplannen/Week 50/10 December.canvas",
     "Lessen/VWO 2/Lesplannen/Week 50/Creative Writing - The City After Dark",
     "kerndoelen-1795431799589.webp",
@@ -329,7 +342,6 @@
     "file:C:/Users/Matsv/AppData/Local/Temp/82d8ab9c-6fc3-4008-bafe-dc551f72ed01_2VA_Paired_Student_Tokens.zip.d01/Ameike Smeets & Anniek Ritzer.pdf",
     "file:C:/Users/Matsv/AppData/Local/Temp/61253ab0-a97e-44d2-b58a-6b53ab164820_2VA_Student_Tokens.zip.820/Ameike Smeets.pdf",
     "file:C:/Users/Matsv/Downloads/English_VWO_Marking_Guide.pdf",
-    "Lessen/VWO 2/Lesplannen/Week 49/VWO6 and Cambridge English/Part-1-Multiple-Choice-Cloze-Test-5-CPE.pdf",
     "Documenten/Bijlages/2 Oct 2026-1790882224469.webp",
     "Documenten/Bijlages/2 Oct 2026-1790882227649.webp",
     "18 November-1794993721347.webp",
